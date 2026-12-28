@@ -29,7 +29,6 @@ fs.appendFile(pathname,"'Hello Javascript!\n",(err)=>{
     console.log('File has been created aynchronously1.');
 });
 
-
  console.log("File operation done!");
     
 
